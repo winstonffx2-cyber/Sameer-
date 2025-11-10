@@ -1,0 +1,179 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Science Universe 🌌</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: radial-gradient(circle at center, #0a0a0a, #000);
+      color: white;
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 30px 20px 10px;
+    }
+
+    h1 {
+      font-size: 3em;
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      animation: glowText 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glowText {
+      from { text-shadow: 0 0 10px cyan; }
+      to { text-shadow: 0 0 25px magenta; }
+    }
+
+    p.subtitle {
+      color: #ccc;
+      font-size: 1.2em;
+      margin-top: 5px;
+    }
+
+    /* Atom animation */
+    .atom {
+      position: relative;
+      width: 250px;
+      height: 250px;
+      margin: 30px auto;
+      border-radius: 50%;
+      animation: spin 5s linear infinite;
+    }
+
+    .orbit {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 1px dashed cyan;
+      border-radius: 50%;
+      animation: orbit 3s linear infinite;
+    }
+
+    .electron {
+      position: absolute;
+      top: -5px;
+      left: 120px;
+      width: 15px;
+      height: 15px;
+      background: cyan;
+      border-radius: 50%;
+      box-shadow: 0 0 15px cyan;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes orbit {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(-360deg); }
+    }
+
+    section {
+      text-align: center;
+      padding: 10px 30px 40px;
+    }
+
+    section p {
+      color: #bbb;
+      font-size: 1.1em;
+      max-width: 600px;
+      margin: 10px auto 40px;
+      line-height: 1.5;
+    }
+
+    /* Info cards */
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      width: 260px;
+      padding: 20px;
+      box-shadow: 0 0 15px rgba(0,255,255,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px cyan;
+    }
+
+    .card h3 {
+      color: cyan;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #ccc;
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #777;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      margin-top: 30px;
+    }
+
+    footer span {
+      color: cyan;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Science Universe</h1>
+    <p class="subtitle">Exploring atoms, galaxies, and the power of human discovery 🌌</p>
+  </header>
+
+  <div class="atom">
+    <div class="orbit"><div class="electron"></div></div>
+    <div class="orbit" style="transform: rotate(60deg);"><div class="electron"></div></div>
+    <div class="orbit" style="transform: rotate(120deg);"><div class="electron"></div></div>
+  </div>
+
+  <section>
+    <p>Science helps us understand the mysteries of our universe -- from the tiniest atom to the largest galaxy. It is the light that reveals how everything works, inspiring inventions that shape the future of humanity.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>⚛️ Atoms</h3>
+        <p>Everything around us is made of atoms -- tiny building blocks that combine in endless ways to form all matter in the universe.</p>
+      </div>
+      <div class="card">
+        <h3>🌌 Space</h3>
+        <p>Space is vast, mysterious, and full of wonders. Galaxies, stars, and planets are born, live, and die -- a cosmic dance that never ends.</p>
+      </div>
+      <div class="card">
+        <h3>⚙️ Technology</h3>
+        <p>Science drives technology. From AI to quantum computers, discoveries push us toward a smarter, more connected future.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Created by <span>Winston FFx</span> | Made with 🔥 & 💡
+  </footer>
+</body>
+</html>
